@@ -1,16 +1,16 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "executable": "Cube.exe",
-  "generatedAt": "2026-11-29T16:11:48.485Z",
-  "patchNotes": "0.1.7\r\nBugfixes for level start\r\nBugfixes for remote host syncing of rounds\r\nMade colours player chosen in Lobby with sync\r\nConfirmation to Esc key to avoid misclicks\r\n\r\n0.1.5\r\nBugfixes for locker and unlockables\r\n\r\n0.1.4\r\nAchievements and unlockables\r\nMystery Cubes earned through winning games and shards\r\n\r\n0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
-  "totalSize": 320845900,
+  "generatedAt": "2026-11-29T16:54:22.225Z",
+  "patchNotes": "0.1.8\r\nChanged room shifting so more rooms move at once\r\nThe exit room is not always there and players will have to wait until it arrives if it isn't there\r\nEndless mode is truly endless\r\nYou now get a Mystery Cube for every round you pass in endless mode.\r\n\r\n0.1.7\r\nBugfixes for level start\r\nBugfixes for remote host syncing of rounds\r\nMade colours player chosen in Lobby with sync\r\nConfirmation to Esc key to avoid misclicks\r\n\r\n0.1.5\r\nBugfixes for locker and unlockables\r\n\r\n0.1.4\r\nAchievements and unlockables\r\nMystery Cubes earned through winning games and shards\r\n\r\n0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
+  "totalSize": 320847948,
   "files": {
     "Cube_Data/app.info": {
       "sha256": "b12aa9aa39cc46e5ae3b32ebf2f6904a2ed49d297f914b114f97840825da1f7f",
       "size": 19
     },
     "Cube_Data/boot.config": {
-      "sha256": "9b1c3d17457914256b04e65be674684759bfff8fd1a110e84cc71212522fc1e4",
+      "sha256": "3fba248a9fcedfff945c69d6d2f78b06cd4ea8978252458cc7b5538e4d2c5f17",
       "size": 156
     },
     "Cube_Data/globalgamemanagers": {
@@ -30,8 +30,8 @@
       "size": 2948
     },
     "Cube_Data/Managed/Assembly-CSharp.dll": {
-      "sha256": "97518cc05976bde753f15fee9ef2afd6c75318322c79116908f976027ebc0600",
-      "size": 433152
+      "sha256": "2bc8647f68042f2180bfca3763a5e3fa0951307bc46b131102b0049ee86b5979",
+      "size": 435200
     },
     "Cube_Data/Managed/Mono.Security.dll": {
       "sha256": "92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6",
