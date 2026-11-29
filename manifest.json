@@ -1,9 +1,9 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "executable": "Cube.exe",
-  "generatedAt": "2026-11-29T11:53:43.954Z",
-  "patchNotes": "0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
-  "totalSize": 241370442,
+  "generatedAt": "2026-11-29T13:49:19.691Z",
+  "patchNotes": "0.1.4\r\nAchievements and unlockables\r\nMystery Cubes earned through winning games and shards\r\n\r\n0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
+  "totalSize": 247366589,
   "files": {
     "Cube_BackUpThisFolder_ButDontShipItWithYourGame/x86_64/lib_burst_generated.txt": {
       "sha256": "181556dfb1a45f559f326e986a70beca3edde461ec03fcc97bc19952136c790c",
@@ -14,28 +14,28 @@
       "size": 19
     },
     "Cube_Data/boot.config": {
-      "sha256": "fbdf098e28301b88233e16952090db0d8a6f0d7a3bc33b3f5f9fede89fd38b69",
+      "sha256": "de350c718bbbb6e885b35fa4c5c49b212d3dcf48b3d74e9bac84d8abdb1f52cc",
       "size": 156
     },
     "Cube_Data/globalgamemanagers": {
-      "sha256": "b12a7a16523fdaf219ef89219a92acc3174295a3cf59818cdd571467ed9de07d",
-      "size": 218772
+      "sha256": "8125c0ec88ca9b945d87648e50989c76399317d7a3facab3ba7e98720040ee22",
+      "size": 221188
     },
     "Cube_Data/globalgamemanagers.assets": {
-      "sha256": "afe2a246d9520e017ff71881e2687f319f593fec518bd6f6430afbaba128ce12",
-      "size": 1413944
+      "sha256": "c752ea4c7332aa8fced4d46eaf6c7d87b248955ab1c95b5394d9b27ea7f82403",
+      "size": 1414296
     },
     "Cube_Data/globalgamemanagers.assets.resS": {
       "sha256": "26b24bbd0bdb7017ecbac3b829c0ed7c4848bc343af5702e96ebdb75a7258b04",
       "size": 6174944
     },
     "Cube_Data/level0": {
-      "sha256": "bd015c04fb780f08209c02eae9ea81bba7a3548e0eaf981877bcc8cfbafdf4c9",
+      "sha256": "c15f22e2701384cde60b510f546c54aa3a9e2bb58ea017efeb81f33047b178e7",
       "size": 2948
     },
     "Cube_Data/Managed/Assembly-CSharp.dll": {
-      "sha256": "d4efe929796123d0b33340fbeaf0fa5b4f04fb7616e39a6809e49de032555afc",
-      "size": 385536
+      "sha256": "7f9277d39ac5bc41828890feb31017eb072b7d7699e4fcb068cc7f0b42df12c1",
+      "size": 424448
     },
     "Cube_Data/Managed/Mono.Security.dll": {
       "sha256": "92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6",
@@ -786,12 +786,12 @@
       "size": 16938920
     },
     "Cube_Data/resources.assets": {
-      "sha256": "e944321827adf5d9a49586ed926d43ca46fd718a90a8e07831b64edebede70c3",
-      "size": 11339612
+      "sha256": "2ed7be8c1048a4b35685ca5767feefe6e3d9a15a106a8670ec57f9c0b5cd3ee0",
+      "size": 11700608
     },
     "Cube_Data/resources.assets.resS": {
-      "sha256": "bcdc79ac16c6fb43e57934102298b6227e8c9b36fa6a764f0699392817cd0b11",
-      "size": 63117344
+      "sha256": "8aa2163b3361af126dbe8f0800d5a95fbebdb975fd6b80b2a9b8501a263584c6",
+      "size": 68710656
     },
     "Cube_Data/Resources/unity default resources": {
       "sha256": "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61",
@@ -802,16 +802,16 @@
       "size": 529540
     },
     "Cube_Data/RuntimeInitializeOnLoads.json": {
-      "sha256": "a74a449d577274488171533888fe4ea246fec6f830e51b2ad0efded446155b52",
-      "size": 14383
+      "sha256": "f21acb42b4900fd7fd20b73cd696d46936496222219676be199d320751fe1626",
+      "size": 14526
     },
     "Cube_Data/ScriptingAssemblies.json": {
       "sha256": "19312914ed220eaa6b17dfe7f7cc7e60e1d18b284cccea9f18546a3fd78ec26d",
       "size": 5915
     },
     "Cube_Data/sharedassets0.assets": {
-      "sha256": "9538b6af1cf0f5d35b784f1e29a895ebd17ec3d4eae9bd143d17452ed310ee14",
-      "size": 16848
+      "sha256": "3531ce856252263765d569862ff5fa50a83fb590546f1f5d0a72126dedb36691",
+      "size": 16864
     },
     "Cube_Data/sharedassets0.assets.resS": {
       "sha256": "393efe6399536384aa91bdfc4e64f244b4d3e1fbb6a4ff145c483ffee64ccb36",
