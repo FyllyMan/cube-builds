@@ -1,37 +1,37 @@
 {
-  "version": "0.1.8",
+  "version": "0.2.1",
   "executable": "Cube.exe",
-  "generatedAt": "2026-11-29T16:54:22.225Z",
-  "patchNotes": "0.1.8\r\nChanged room shifting so more rooms move at once\r\nThe exit room is not always there and players will have to wait until it arrives if it isn't there\r\nEndless mode is truly endless\r\nYou now get a Mystery Cube for every round you pass in endless mode.\r\n\r\n0.1.7\r\nBugfixes for level start\r\nBugfixes for remote host syncing of rounds\r\nMade colours player chosen in Lobby with sync\r\nConfirmation to Esc key to avoid misclicks\r\n\r\n0.1.5\r\nBugfixes for locker and unlockables\r\n\r\n0.1.4\r\nAchievements and unlockables\r\nMystery Cubes earned through winning games and shards\r\n\r\n0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
-  "totalSize": 320847948,
+  "generatedAt": "2026-12-03T20:09:57.576Z",
+  "patchNotes": "0.2.1\r\nReworks hatch climbing to be more simple and the movement logic to be more familiar with traditional gameplay\r\nReworked outer shell lighting to use more dynamic lights rather than static lights\r\nOptimisation and performance pass\r\nCredits added into game\r\nVolumetric lights and haze\r\nScreen Space Reflections added\r\nExpanded on real time lighting rather than baked lighting\r\nReal time reflections with baked reflections as fallback\r\nWebsite stats to track players runs\r\n\r\n0.2.0\r\nSeasonal content\r\nRedesigned how names and titles are visible in game\r\nTweaked lobby colours for better visibility\r\nTweaked the bridge room and room moving logic\r\nFixed issue with lights on the outer shell not allowing more than one hatch open at once so on a corner room it no longer glitches\r\nSmall bug fix where sometimes players can sink through the floor during desync\r\n\r\n0.1.8\r\nChanged room shifting so more rooms move at once\r\nThe exit room is not always there and players will have to wait until it arrives if it isn't there\r\nEndless mode is truly endless\r\nYou now get a Mystery Cube for every round you pass in endless mode.\r\n\r\n0.1.7\r\nBugfixes for level start\r\nBugfixes for remote host syncing of rounds\r\nMade colours player chosen in Lobby with sync\r\nConfirmation to Esc key to avoid misclicks\r\n\r\n0.1.5\r\nBugfixes for locker and unlockables\r\n\r\n0.1.4\r\nAchievements and unlockables\r\nMystery Cubes earned through winning games and shards\r\n\r\n0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
+  "totalSize": 347814683,
   "files": {
     "Cube_Data/app.info": {
       "sha256": "b12aa9aa39cc46e5ae3b32ebf2f6904a2ed49d297f914b114f97840825da1f7f",
       "size": 19
     },
     "Cube_Data/boot.config": {
-      "sha256": "3fba248a9fcedfff945c69d6d2f78b06cd4ea8978252458cc7b5538e4d2c5f17",
+      "sha256": "0b3f9055863b632f9797ead4f7ded01086dd31ce2fb0d8dcf46ebca87cc99cc7",
       "size": 156
     },
     "Cube_Data/globalgamemanagers": {
-      "sha256": "4b18c518ea3d43f44de9abc3fe81026071d8df0c2bba0588b8a959ac1d8c3cb6",
-      "size": 242644
+      "sha256": "2fd356f0f0f70be429c300e19e0450aacce1b7f7cc2bba1ce3129858d1b2ab36",
+      "size": 429892
     },
     "Cube_Data/globalgamemanagers.assets": {
-      "sha256": "76e38c68fee79aa1ef137b5907ec9490374193cb61cc15f8d5c14f8f86591fc1",
-      "size": 1414424
+      "sha256": "1157089f623f3581cecac3abd9eac65defd2584f38f123cc8746f428ba6db994",
+      "size": 1500240
     },
     "Cube_Data/globalgamemanagers.assets.resS": {
       "sha256": "26b24bbd0bdb7017ecbac3b829c0ed7c4848bc343af5702e96ebdb75a7258b04",
       "size": 6174944
     },
     "Cube_Data/level0": {
-      "sha256": "9975f888744ad6def19a7a72811f50a18928158fccb0a8f0432f023a43204ac5",
+      "sha256": "f8c39f840ae58296bd27f0df58c67cd6cbe72183090b08f4e47341b5ff97fde4",
       "size": 2948
     },
     "Cube_Data/Managed/Assembly-CSharp.dll": {
-      "sha256": "2bc8647f68042f2180bfca3763a5e3fa0951307bc46b131102b0049ee86b5979",
-      "size": 435200
+      "sha256": "8e5b0ae2a04b5afe39a4e1ef2c0391f79cb1052726c628bc7b015a079e1bc65a",
+      "size": 527360
     },
     "Cube_Data/Managed/Mono.Security.dll": {
       "sha256": "92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6",
@@ -142,27 +142,27 @@
       "size": 136704
     },
     "Cube_Data/Managed/unity-websocket-sharp.dll": {
-      "sha256": "79a74353d0b0ff5a98a8da70f1d07916a9e5096497ec8bae61c47d102ba08cc1",
+      "sha256": "ab2ba9b33da8818d2bdc80831f326f9f68c41ca70720a91ed1fa78ac6c1e004b",
       "size": 214016
     },
     "Cube_Data/Managed/Unity.AI.MCP.Runtime.dll": {
-      "sha256": "a147ea16bc4ebd4ee997313535c111fc15e41ec05b640d2f67a3d9fb1b827629",
+      "sha256": "4d189719efa8714b730c5140c004aa7657399fb60ab2151582b56f4dc36976d8",
       "size": 9728
     },
     "Cube_Data/Managed/Unity.AI.Tracing.dll": {
-      "sha256": "afc840a671c5cebd156e294e7f74032d8b25d96773dfa3c20e6b7c1ff7c81880",
+      "sha256": "13bbbcfec3d93c6ddb24c2054c541183639b176621f2c455d28d948d1f9b313d",
       "size": 28160
     },
     "Cube_Data/Managed/Unity.AppUI.TextMateLib.dll": {
-      "sha256": "42dfebd39ea57a699843fd9fa81c46407ed2aede127ace6a097b6454fb12494d",
+      "sha256": "7d9ca575ec71dea4702ac09284f51ce2232b2342f147234f717229cfdf514e8e",
       "size": 15360
     },
     "Cube_Data/Managed/Unity.Burst.dll": {
-      "sha256": "1d7208a9ee3bb35b2b1a132c860ba9cabdc6f5f6f3e7b84fd61e39b05fd9adb5",
+      "sha256": "1774c950e0a0035b1f819ac8caf308b237f09a7ad4aba1525f691d710fc16f30",
       "size": 5120
     },
     "Cube_Data/Managed/Unity.Collections.dll": {
-      "sha256": "53fd259124f649607ba536630e79c76e97551107ab547bd731bf93b9e4052ea5",
+      "sha256": "59a5d37099f0f9560a343ac41681e789acaa4f6de345ba056ef30007a1473a2b",
       "size": 443904
     },
     "Cube_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll": {
@@ -170,123 +170,123 @@
       "size": 5120
     },
     "Cube_Data/Managed/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.dll": {
-      "sha256": "b214f58ca1b1f759504fcc56d18e3642aa3601f780d8dd2b1763953ecf4251dc",
+      "sha256": "0ab261e7bd6324a676fc72b97d18113ef975a474cab1a1d99330d17ed3f19265",
       "size": 4608
     },
     "Cube_Data/Managed/Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll": {
-      "sha256": "31a0189c40efd5d6be8de31754ccd8da4b4b912c098ab4fdac26409cbaf51747",
+      "sha256": "6a99836adc80f04b373c97309c5a47fb98626ccb858c4f534ffdaef12b6e3aae",
       "size": 4096
     },
     "Cube_Data/Managed/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll": {
-      "sha256": "c7684c7d6408b24a7088767e23c34226b44e34f85d368cab41b7e5b417221c6d",
+      "sha256": "1e6814b2db8c5f3f5e773434bc3863357c4b78145a3e5e590acaeda19b32718f",
       "size": 4096
     },
     "Cube_Data/Managed/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll": {
-      "sha256": "66a011f023c3256e8baf1f059044c3a89d5991c99673a21f0d0f40cc6a8e91af",
+      "sha256": "baa0bbf1317f6ebd8bafe5d18f2c614e626e3bd4870024d3e8cefbdfd6a908aa",
       "size": 4608
     },
     "Cube_Data/Managed/Unity.InferenceEngine.dll": {
-      "sha256": "50ddae9d2b7c4f6f3ed8f7c7b72b256f5faf05dcaa9da053111561c54fee60b9",
+      "sha256": "8f41f89003f42806a30ad580d0b72675409caba3e88ea9ef01d7570372e33725",
       "size": 1225728
     },
     "Cube_Data/Managed/Unity.InferenceEngine.Tokenization.dll": {
-      "sha256": "91b7c09ade3cd5671e092849b14050ee59fdf1a25d5a1112db88df3fe0be3068",
+      "sha256": "2850cc9f3fd6af74724e37710effbc9487bfa0ad4bc889f3a55eb9b2cefa53cd",
       "size": 158720
     },
     "Cube_Data/Managed/Unity.InputSystem.dll": {
-      "sha256": "63ffe8d6a715585169f1ede389ddd97591b8b5c8e88f58abd312df3fa816b5e9",
+      "sha256": "13c86fc68185ec24de82101a5ed79fbd1fa6d249a5743d6b16a9116d42a7f972",
       "size": 1095168
     },
     "Cube_Data/Managed/Unity.InputSystem.ForUI.dll": {
-      "sha256": "c843cce563160190d2864313e12f251f7097e21b3db0bd128d1c77805beb8a71",
+      "sha256": "ead59a6887dc6de1d2c8246e6692fa25b6d9907d0311375c00da28398e86ed3c",
       "size": 15360
     },
     "Cube_Data/Managed/Unity.InternalAPIEngineBridge.004.dll": {
-      "sha256": "470211aa4d1f7b8523ce96f4f87582d859dd9eeb853cefdb8cb481b4bc87ffb4",
+      "sha256": "bffa3554d01a93ecc38e188350f6586bb961d81263f7fa424ca40e098db8040b",
       "size": 4096
     },
     "Cube_Data/Managed/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll": {
-      "sha256": "0125552ad4193374569b4fa5d027ff13c79d3b6db7526e9e1c7bffe8a35d4d6f",
+      "sha256": "cbbe06ec23595fd205a90513a88a240447cb8cc61406719ea4ade90861f779a0",
       "size": 5632
     },
     "Cube_Data/Managed/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll": {
-      "sha256": "59f58fcf935f5fe7a2e4c2df211bdc38206696798f9342a717cfd66bf147f100",
+      "sha256": "4ddee9ee3ab64d76bcd0b05f1ae8cc7e919061b7f15196d49a516095a50265ca",
       "size": 3584
     },
     "Cube_Data/Managed/Unity.Mathematics.dll": {
-      "sha256": "f009d9d391921e8dcf9e5cad9ff0025cea8907856d5eb1157ad111af39100c0f",
+      "sha256": "635eb29b4ed3da8ad108d90b6a511ce44f5f20d14bdd3188b9b48bb60955583c",
       "size": 5632
     },
     "Cube_Data/Managed/Unity.Netcode.Runtime.dll": {
-      "sha256": "dccd7f18f926c78e965e8b155d99a90cdb539cf04e56e33ab6dc4116e59d3541",
+      "sha256": "c8c14cb1dbcf0d97747d6c999d193c2528d0238325dda96a345d3c00006e4b31",
       "size": 606720
     },
     "Cube_Data/Managed/Unity.Networking.Transport.dll": {
-      "sha256": "a0bcf36096de99315c55105bc89d1dda89f3d28f748a4609d905d5b869bf19f1",
+      "sha256": "e9bc6559485bc4ce2f484e181d1b7ce9a165e660b5a8726105b97dfcaf4c46a8",
       "size": 215040
     },
     "Cube_Data/Managed/Unity.Networking.Transport.NetcodeInterop.dll": {
-      "sha256": "9c1b589417dc5408c0c1ad0f14ddf71b8eb8ce049db4595f2ab2b9f53d269449",
+      "sha256": "8e74c0cf420ff7772df387e7db35a5fabc0ade630f64332aea87dddfbce1854e",
       "size": 10240
     },
     "Cube_Data/Managed/Unity.PathTracing.Runtime.dll": {
-      "sha256": "31baf0e881d84e9ba8eed8f54afab035c2247645a83f7c9156d807364bfd65fb",
+      "sha256": "3a4491ff44e2dd0cb5bfaea688b698789042f8ff7d37a48bcf959fdd68ce0ab2",
       "size": 152576
     },
     "Cube_Data/Managed/Unity.Pipeline.Attributes.dll": {
-      "sha256": "8e67659428b38753e74e91287ad38b5978e45682d89196f5a479a4d5bddc07a8",
+      "sha256": "2b78d846ef319a3425f2dcef48687829f83fc7e0902aaa7721f487be4360fedc",
       "size": 10240
     },
     "Cube_Data/Managed/Unity.Profiling.Core.dll": {
-      "sha256": "94ce4346d17285ae8f1e66d29eccaef99ed08e49b650eff91ac1b15f2eb7f695",
+      "sha256": "f6acc0b1473a01a94f4cc5a9deb8df79e68cd01e69f4511bac705f3064c16b55",
       "size": 8192
     },
     "Cube_Data/Managed/Unity.Recorder.Base.dll": {
-      "sha256": "217a1791ca910eb558dd11c6716516d8f2176cfd1b511e0710f94711a65adb72",
+      "sha256": "880329e7da046d8965b1d8ee526e61a5248c1c99153b2a04825ec0a5e17fc186",
       "size": 4096
     },
     "Cube_Data/Managed/Unity.Recorder.dll": {
-      "sha256": "1d2e7b1b750a8d5deb59ef4269206e2f8c67367b6338b238959c96e2491ccac6",
+      "sha256": "4d1245d1bc8d23628b8a175e8bc2488babeba0283f1deb59b8d4f8bbd3a96cdb",
       "size": 5632
     },
     "Cube_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll": {
-      "sha256": "30058db4b8ca2563363bbff68a47def484f7e6402b570775b4fd9d83270970dc",
+      "sha256": "e4d21c64a62d6737d87b7df1586d58e8543cffaef7d56439bee7c70a70619cb0",
       "size": 7680
     },
     "Cube_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll": {
-      "sha256": "eae2ef9e65cb8d031c48b2559ea3467312707c2f3452f6d7d9cf02ff4da8dbb8",
+      "sha256": "a7543e556ed79dde9949a539f77310678d6c4b898adec2e97a4c2f6704b9e9c3",
       "size": 1085952
     },
     "Cube_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll": {
-      "sha256": "1d2d52999d24d9c3f237559294663b88184ab25364430fc18aa3234559e3a3f3",
+      "sha256": "617a269a9301f01ee429970e56a3428619f33774a544fd691d93f31125ee1926",
       "size": 11264
     },
     "Cube_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll": {
-      "sha256": "ce7ec3beee41a3525e2f6a8ea250b05e863f0e246248178a776fc6b68715d788",
+      "sha256": "78e54f1ac5647839f361ff4f61847475398afbcc10221881f610e164435578b3",
       "size": 3584
     },
     "Cube_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll": {
-      "sha256": "f6e57a915d130fdee7ae113bb46ba0cbf88faa734ac14eefb1b33a87bf7c47e0",
+      "sha256": "1ad5d060689286f50f846dfbf8230af2f9d22fe0fdb8a667544f2fe551bd3580",
       "size": 274944
     },
     "Cube_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll": {
-      "sha256": "5699e0310c1d64b676b3ef8ae771c61429e0d2be02213c85ded77e768c204c8f",
+      "sha256": "0f91d5c2c1cf7bd96769264bd6ca0218c993f3aacedd7e33cbab2bd91eabecb9",
       "size": 3584
     },
     "Cube_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll": {
-      "sha256": "f65dfacf6eda11e529dc48a85973af788286a0640359b2c63cf24d0e059399d0",
+      "sha256": "a98d8979187ecf4494f764cd247454fc39fea7b09bff75ab3111d07a7818070b",
       "size": 216064
     },
     "Cube_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll": {
-      "sha256": "a0c600192d87f925283cf85220f04babef631b9776677720556993ddd4a09e37",
+      "sha256": "9560d5b8bcd3633d5186a7234cc931c06c71f17c8434a3f5bc5a065e01890458",
       "size": 4096
     },
     "Cube_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll": {
-      "sha256": "dc862e1626089139ba7c71aedd239414d1fcd388fdf2e479ebf13dbf5072e602",
-      "size": 753152
+      "sha256": "a1ebe0de4a1efbeee870b013e1c93d89ab0324f2cc164c89448a6332d61a5b29",
+      "size": 777728
     },
     "Cube_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll": {
-      "sha256": "88a51c70d1f810b5e093b47fc62697736b547231f8385ca7519465f1f0fcd217",
+      "sha256": "831bffa6c715e62f181dafb862878a0e4a85662ec01ff4fa22b735998bc4fe58",
       "size": 3584
     },
     "Cube_Data/Managed/Unity.Scripting.dll": {
@@ -294,95 +294,95 @@
       "size": 70576
     },
     "Cube_Data/Managed/Unity.Services.Authentication.dll": {
-      "sha256": "6036b3e04992c9189879209edc88fc0599f480a9c191b3ed37ab520f2c76e94e",
+      "sha256": "9bf56760a4ddf37b9f4561a55bbf9e19a469fa00775d27d58a1a17a5c5ed74dd",
       "size": 140288
     },
     "Cube_Data/Managed/Unity.Services.Authentication.PlayerAccounts.dll": {
-      "sha256": "f81bf1342e78d5d453e8c604cbbc7c1ca9258aec0d3b2fb1407a484e008a84cc",
+      "sha256": "89e60321970d60c32bdf7f1895ba67d3c1ed41b9b66542d87a2f7bf30a8630ce",
       "size": 36864
     },
     "Cube_Data/Managed/Unity.Services.Core.Analytics.dll": {
-      "sha256": "07156b04247ffa618582b480ad66a96c4cc88c09af53b4aa4f9b425796b3233f",
+      "sha256": "4808cccfa92eaaf2c9f4ce8cee24b101356e79ef4f89aa9ab020dde2d1ec035d",
       "size": 4096
     },
     "Cube_Data/Managed/Unity.Services.Core.Components.dll": {
-      "sha256": "c49f461400df6e7abb10b262aff605407ea5ab4b48a81f146f137bd0cdb3c198",
+      "sha256": "d4006b2d8dfbf0ab59747ee583869aa1382164ba9443d3284fe672bcd1cc99ea",
       "size": 9216
     },
     "Cube_Data/Managed/Unity.Services.Core.Configuration.dll": {
-      "sha256": "ed05a26a2cb7960d01b765df1ea43c6aecf337beb895527dbc4e571e3f0b8bd0",
+      "sha256": "dc27d08ebe991f2a4b7ae05235f037e30f358891adb4195e6a5e20083e4f4db0",
       "size": 11776
     },
     "Cube_Data/Managed/Unity.Services.Core.Device.dll": {
-      "sha256": "a1516dbfeac9b1d74eb82a820d1c7dcc57d9983b06eb760e6a4b03a62c395016",
+      "sha256": "95c0397ea90d3e39817fbbb518a7380aaf5601fe46d1648a131f24c006a297ef",
       "size": 6144
     },
     "Cube_Data/Managed/Unity.Services.Core.dll": {
-      "sha256": "73c089cb0873b36eacf020f9d174034ba9762db3d1b15964bc91bfd1b5ea1721",
+      "sha256": "db07bfdb98dfbe37551da8849dfc0830b18c967ee5e417ad28ef1090fe9f31fb",
       "size": 15360
     },
     "Cube_Data/Managed/Unity.Services.Core.Environments.dll": {
-      "sha256": "be4625a983d88c7a88c5c8c9251675beb64fd2f5bacd7ea70ca6ffeb9fec4b11",
+      "sha256": "1ddfc83dc4ebf7deeb741f6c9b8f24e87af9e24c463a9118ae8819e09d6295c9",
       "size": 4096
     },
     "Cube_Data/Managed/Unity.Services.Core.Environments.Internal.dll": {
-      "sha256": "e388c2b2b1d4933065abb4bb10806e5bee59dc856e5ee1be95c108e7f0fb21ab",
+      "sha256": "001e29314ce6d42de7994c4b06002375abc472e3c0ce14d856e5bf0c1de086e0",
       "size": 3584
     },
     "Cube_Data/Managed/Unity.Services.Core.Internal.dll": {
-      "sha256": "7cecd60e059c9059ef39d84e2588393a5d91f37efb238b6487a22ba570eb0792",
+      "sha256": "c478b59c9882f592e96c15e668f84c1bbecd1c9058bda2eae86f59e57178ed4d",
       "size": 60416
     },
     "Cube_Data/Managed/Unity.Services.Core.Networking.dll": {
-      "sha256": "e25d58f2af8e86a8f367239f6cd0495a68245e934213e6b2bf1a1b3cac5c3ddf",
+      "sha256": "e556b878c83f0845b7c1ab55649bd23b5b951dc1734a285d07430338ad4b480a",
       "size": 6656
     },
     "Cube_Data/Managed/Unity.Services.Core.Registration.dll": {
-      "sha256": "3804ec492d63aeb4595754baca21f3e343d97b5182feb35af8848d1ec28c8884",
+      "sha256": "b83e42d1eb353eb7f9bc048d997a688008e51dc53c146aa1288dbbcb55be9f74",
       "size": 17920
     },
     "Cube_Data/Managed/Unity.Services.Core.Scheduler.dll": {
-      "sha256": "0e1e98740aaf34fabb5ca6d4d6774584d98105bc52a0617c24a7e2e5afc451db",
+      "sha256": "ad884e949c3b62d5509cb432e0075d9e234dfe083706ab76f2d064f4410b2fca",
       "size": 10752
     },
     "Cube_Data/Managed/Unity.Services.Core.Telemetry.dll": {
-      "sha256": "a47e57a1fb6de8795a0dc897894a89e2a8e795df59ef19878001e0a018dc9073",
+      "sha256": "6022f1491786d9c9517cad42c6d8512ff97ef90b53a737f684868b28a065a790",
       "size": 6144
     },
     "Cube_Data/Managed/Unity.Services.Core.Threading.dll": {
-      "sha256": "2f433391d76115687d1de46a0e7c1df51dfa76da6d2ab4c7cd0cf48d3999c2f4",
+      "sha256": "480de7cc11dba462700c9dbe9b94ef94105570e09261ab842b287c70cf2f751f",
       "size": 5632
     },
     "Cube_Data/Managed/Unity.Services.Multiplayer.dll": {
-      "sha256": "0d67c60aa5544b84c3764636606634dfa86dcbb8a225bd05b4808d7c961fb6e9",
+      "sha256": "6ecab64503b6eded76e9ebc565a75d874a246ab0c92a5b1f04ac451ada4948df",
       "size": 675328
     },
     "Cube_Data/Managed/Unity.Services.QoS.dll": {
-      "sha256": "cc4720edd31edf9f8dc41af61392d7a5980b7be7a4106ad3d3c5c5fe8fab3135",
+      "sha256": "9c4f1f69d726f6b2390c2bd0b3627b094346b828f87e5be8e6180a9b4642fad5",
       "size": 129536
     },
     "Cube_Data/Managed/Unity.Services.Vivox.dll": {
-      "sha256": "fde43beae7b329bbc9f577695e03c0411722a1f95146d625620b8132964b9dd4",
+      "sha256": "f98a6b784e3de7a475b122ff3d768231e0e1f4ddf46b728de8e902f29df85a66",
       "size": 1534976
     },
     "Cube_Data/Managed/Unity.Services.Wire.Internal.dll": {
-      "sha256": "f680fe65fe6c732114154dae12a426b93164620d11ef9658f08e184efad1bcb0",
+      "sha256": "1a741887e78c55999f03969871dd2289be55f7e838c55c505228dbf3f3eda554",
       "size": 58368
     },
     "Cube_Data/Managed/Unity.SurfaceCache.Runtime.dll": {
-      "sha256": "31f99904095c23e796d4b6ba38d794a7949285b43aeede153e468bf38f23f3a3",
+      "sha256": "e440c71f2e65a4a1b76b21f3775cce70217e2f9c158519b90222ff315bab6661",
       "size": 35840
     },
     "Cube_Data/Managed/Unity.TextMeshPro.dll": {
-      "sha256": "606419bb3fe1e4d20661bced3bbac113ede0e2187a4b3e1984fee817009429e2",
+      "sha256": "5c785844149fe306cd49b686c959c99c85e3c09641b9ff4de065d263b45b6614",
       "size": 440832
     },
     "Cube_Data/Managed/Unity.Timeline.dll": {
-      "sha256": "34fef3712f5ad5711a5b7767a5a54c29214c81bfdd8bb9e014c4c5a00ee70cfd",
+      "sha256": "f2de1fccbc14961d41513c085b8c6c439c24fd3478700345e50306287f80f8d0",
       "size": 120832
     },
     "Cube_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll": {
-      "sha256": "22f916d8f224b07b9968720e76e7a138e35076abb6c38a24d1a97f3ae29cdafd",
+      "sha256": "74c608be2f23acc3a58c107b365d1b39b6557a542274c89ba30d797f40bb2245",
       "size": 101376
     },
     "Cube_Data/Managed/UnityEngine.AccessibilityModule.dll": {
@@ -654,7 +654,7 @@
       "size": 73648
     },
     "Cube_Data/Managed/UnityEngine.UI.dll": {
-      "sha256": "3a6c416bdb2a5536bbd622a2de04c4668e12b2ebf3f8bb303e7b4669cfed224c",
+      "sha256": "150c9e9942ec53c7374ebc75ee0659249de992d7aa7f2f3c4144dcdd1ba9a977",
       "size": 269824
     },
     "Cube_Data/Managed/UnityEngine.UIElementsModule.dll": {
@@ -766,7 +766,7 @@
       "size": 1039272
     },
     "Cube_Data/Plugins/x86_64/lib_burst_generated.dll": {
-      "sha256": "24f1aff36629cdaf736d6412af4ae594a5aa18e7a949836dcfe763fa00fc76f3",
+      "sha256": "66319ec0243a3168dcf86c2bf49dfb65093f12b8d3fe8f30e396931a8c1aebe5",
       "size": 2059776
     },
     "Cube_Data/Plugins/x86_64/libonigwrap.dll": {
@@ -782,33 +782,37 @@
       "size": 16938920
     },
     "Cube_Data/resources.assets": {
-      "sha256": "71e6309688bbecc33fadd135a7a9a3ef23fa971bbdcd846d6e27eb48dfd935eb",
-      "size": 19675872
+      "sha256": "25594825c71ae7c8d2f03c4e1658a1e5cdc687d1e057836861b171c177737bab",
+      "size": 25480860
     },
     "Cube_Data/resources.assets.resS": {
-      "sha256": "c8873e5f40f2d6736a01273c453a179327da36d95d98a59bbd3d886f3810df0a",
-      "size": 134904176,
-      "url": "https://github.com/FyllyMan/cube-builds/releases/download/v0.1.5/Cube_Data__resources.assets.resS"
+      "sha256": "1d8ba02dbe8b19ce4dc340a7554699db1da74b969f391c2f38f48293bb9cdece",
+      "size": 155364048,
+      "url": "https://github.com/FyllyMan/cube-builds/releases/download/v0.2.1/Cube_Data__resources.assets.resS"
+    },
+    "Cube_Data/resources.resource": {
+      "sha256": "4ebcd0e58b9a1aa1e055203604e9fe055b1e6f9e433046bc371e1720cb77af0c",
+      "size": 289408
     },
     "Cube_Data/Resources/unity default resources": {
       "sha256": "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61",
       "size": 5919584
     },
     "Cube_Data/Resources/unity_builtin_extra": {
-      "sha256": "3176205bd4877a8909ede03ce309db669df6f06841a0c8399f33d6c5b0ec4e0e",
-      "size": 529540
+      "sha256": "22e834997900cc2d1f6a2e5e40f34b6f899f4122a67a6d83620979e8ddcc960d",
+      "size": 551684
     },
     "Cube_Data/RuntimeInitializeOnLoads.json": {
-      "sha256": "f21acb42b4900fd7fd20b73cd696d46936496222219676be199d320751fe1626",
-      "size": 14526
+      "sha256": "6df5a1a480bd7d711d5519348ef780b2719f2693dddee40890fcdc6cc74daf97",
+      "size": 14665
     },
     "Cube_Data/ScriptingAssemblies.json": {
       "sha256": "19312914ed220eaa6b17dfe7f7cc7e60e1d18b284cccea9f18546a3fd78ec26d",
       "size": 5915
     },
     "Cube_Data/sharedassets0.assets": {
-      "sha256": "e77499d07f5c3a69281c048e05e435c926afd87af4e72ffb8585d0b97d1ec513",
-      "size": 16908
+      "sha256": "6a627dafb307d3a6d931d37062dea8672cb68a09ce5067dbe12d11e2f88b26ab",
+      "size": 17292
     },
     "Cube_Data/sharedassets0.assets.resS": {
       "sha256": "393efe6399536384aa91bdfc4e64f244b4d3e1fbb6a4ff145c483ffee64ccb36",
