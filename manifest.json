@@ -1,37 +1,37 @@
 {
-  "version": "0.2.6",
+  "version": "0.2.7",
   "executable": "Cube.exe",
-  "generatedAt": "2026-12-15T01:16:57.710Z",
-  "patchNotes": "0.2.6\r\nAdded stillness scanner trap\r\nAdded floor blades trap\r\nAdded gas trap\r\nRemoved STP anti-aliasing option\r\nNew escape cinematic\r\nAdded public games with Quick Join and a game browser\r\nAdded a leave lobby button\r\nAdded a player list to the pause menu\r\nAdded muting players for yourself\r\nAdded a start timer to public lobbies\r\nKicked players can no longer rejoin\r\nAdded a version check when joining\r\n\r\n0.2.5\r\nRemoved flashing wall panels when a trap is triggered\r\nTraps now have physical tells in the room to give them away\r\nReworked room movement to remove empty spaces and have the levels more difficult to navigate when rooms move\r\nUpdated how stats upload to the website and added some fun stats\r\nLauncher updated with self updating features\r\n\r\n0.2.4\r\nPlayers can mark rooms with chalk marks inside hatches\r\nContextual hints for first time players\r\nOptimisation and performance pass\r\n\r\n0.2.3\r\nReplaced some procedural animations with animation clips\r\nAdded the ability to push players\r\n\r\n0.2.2\r\nRoom movement are now more random and not shifts between empty spaces\r\nFixed player syncing during room shifting\r\nHatches collision fixed so players cannot clip through\r\nSmall UI fixes\r\n\r\n0.2.1\r\nReworks hatch climbing to be more simple and the movement logic to be more familiar with traditional gameplay\r\nReworked outer shell lighting to use more dynamic lights rather than static lights\r\nOptimisation and performance pass\r\nCredits added into game\r\nVolumetric lights and haze\r\nScreen Space Reflections added\r\nExpanded on real time lighting rather than baked lighting\r\nReal time reflections with baked reflections as fallback\r\nWebsite stats to track players runs\r\n\r\n0.2.0\r\nSeasonal content\r\nRedesigned how names and titles are visible in game\r\nTweaked lobby colours for better visibility\r\nTweaked the bridge room and room moving logic\r\nFixed issue with lights on the outer shell not allowing more than one hatch open at once so on a corner room it no longer glitches\r\nSmall bug fix where sometimes players can sink through the floor during desync\r\n\r\n0.1.8\r\nChanged room shifting so more rooms move at once\r\nThe exit room is not always there and players will have to wait until it arrives if it isn't there\r\nEndless mode is truly endless\r\nYou now get a Mystery Cube for every round you pass in endless mode.\r\n\r\n0.1.7\r\nBugfixes for level start\r\nBugfixes for remote host syncing of rounds\r\nMade colours player chosen in Lobby with sync\r\nConfirmation to Esc key to avoid misclicks\r\n\r\n0.1.5\r\nBugfixes for locker and unlockables\r\n\r\n0.1.4\r\nAchievements and unlockables\r\nMystery Cubes earned through winning games and shards\r\n\r\n0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
-  "totalSize": 354143446,
+  "generatedAt": "2026-12-15T21:02:50.003Z",
+  "patchNotes": "0.2.7\r\nAdded Steam account linking for the online leaderboard\r\nFixed black screen during lobby countdown\r\n\r\n0.2.6\r\nAdded stillness scanner trap\r\nAdded floor blades trap\r\nAdded gas trap\r\nRemoved STP anti-aliasing option\r\nNew escape cinematic\r\nAdded public games with Quick Join and a game browser\r\nAdded a leave lobby button\r\nAdded a player list to the pause menu\r\nAdded muting players for yourself\r\nAdded a start timer to public lobbies\r\nKicked players can no longer rejoin\r\nAdded a version check when joining\r\n\r\n0.2.5\r\nRemoved flashing wall panels when a trap is triggered\r\nTraps now have physical tells in the room to give them away\r\nReworked room movement to remove empty spaces and have the levels more difficult to navigate when rooms move\r\nUpdated how stats upload to the website and added some fun stats\r\nLauncher updated with self updating features\r\n\r\n0.2.4\r\nPlayers can mark rooms with chalk marks inside hatches\r\nContextual hints for first time players\r\nOptimisation and performance pass\r\n\r\n0.2.3\r\nReplaced some procedural animations with animation clips\r\nAdded the ability to push players\r\n\r\n0.2.2\r\nRoom movement are now more random and not shifts between empty spaces\r\nFixed player syncing during room shifting\r\nHatches collision fixed so players cannot clip through\r\nSmall UI fixes\r\n\r\n0.2.1\r\nReworks hatch climbing to be more simple and the movement logic to be more familiar with traditional gameplay\r\nReworked outer shell lighting to use more dynamic lights rather than static lights\r\nOptimisation and performance pass\r\nCredits added into game\r\nVolumetric lights and haze\r\nScreen Space Reflections added\r\nExpanded on real time lighting rather than baked lighting\r\nReal time reflections with baked reflections as fallback\r\nWebsite stats to track players runs\r\n\r\n0.2.0\r\nSeasonal content\r\nRedesigned how names and titles are visible in game\r\nTweaked lobby colours for better visibility\r\nTweaked the bridge room and room moving logic\r\nFixed issue with lights on the outer shell not allowing more than one hatch open at once so on a corner room it no longer glitches\r\nSmall bug fix where sometimes players can sink through the floor during desync\r\n\r\n0.1.8\r\nChanged room shifting so more rooms move at once\r\nThe exit room is not always there and players will have to wait until it arrives if it isn't there\r\nEndless mode is truly endless\r\nYou now get a Mystery Cube for every round you pass in endless mode.\r\n\r\n0.1.7\r\nBugfixes for level start\r\nBugfixes for remote host syncing of rounds\r\nMade colours player chosen in Lobby with sync\r\nConfirmation to Esc key to avoid misclicks\r\n\r\n0.1.5\r\nBugfixes for locker and unlockables\r\n\r\n0.1.4\r\nAchievements and unlockables\r\nMystery Cubes earned through winning games and shards\r\n\r\n0.1.3\r\nReworked player animations to cover head movement, idle animations, movement, climbing, crouching, crawling\r\nReworked UI and main menu to be more adaptable to future features and for easier lobby/game management and player customisation\r\nAdded an outer shell so players can see and fall out of the structure\r\nRemoved certain text elements to keep things more clean and simple\r\nRoom shifting changed to be more accurate to the movie\r\nAdded Lore mode which adds accurate room numbering system which involved the Prime Number, Power of a Prime and Cartesian Coordinates hidden in the numbers\r\nEnd of run summary with map of your travel in 3D\r\nChanged sounds to remove the temporary synth sounds for more intentional sounds\r\nAdded game settings so you don't have to leave a lobby to change settings\r\nFixed bug getting stuck in empty rooms\r\nAdded Endless gamemode\r\nAdded Insider gamemode\r\n\r\n\r\n0.1.2\r\nRemoved flickering room lights\r\nLowered brightness of wall lighting for easier vision and more consistent moody lighting\r\nFixed stuck UI text when killed by a trap\r\nAll traps can be triggered by throwing boots\r\nBetter syncing of players to remove lag and glitchy spectating\r\nThird person spectator camera with wall collision\r\nBoots have an outline when thrown to help find them\r\nIK physics based movement and player ragdolls (early testing)\r\n\r\n0.1.1\r\nMade hatch interactions more realistic with distance for interaction\r\nName tags when close to a player\r\nTweaked visuals for traps and procedural sounds\r\nMaterials and lighting tweaks and improvements\r\nMade join codes hidden by default and can be made visible by holding right click while hovering over it. Left click will copy it without revealing it.\r\nVoice chat with settings. 3D positional with occlusion (untested fully)\r\nFixed seams where lights leaked through.\r\nRedesigned UI to make them easier to read and be less straining, also added mic indicators to lobby names and host controls for kicking and muting players.",
+  "totalSize": 356222642,
   "files": {
     "Cube_Data/app.info": {
       "sha256": "b12aa9aa39cc46e5ae3b32ebf2f6904a2ed49d297f914b114f97840825da1f7f",
       "size": 19
     },
     "Cube_Data/boot.config": {
-      "sha256": "f9d49426e62de804184b659ed143ff124220af4f5f6bb7165f3b7827ab415f82",
+      "sha256": "c0e45f7255a46efe7a85ea740c4d084f015bd00f6963e4a372f325494a63c7eb",
       "size": 156
     },
     "Cube_Data/globalgamemanagers": {
-      "sha256": "dfc2a0f51cd71283e834a74261a42340b538a8e4ba1e5aa6adb6a562e73554c8",
-      "size": 465412
+      "sha256": "5014609d251a1721ab62786a09dc8974ec4bca3203e32bb1a8fb3b3d00da1e92",
+      "size": 465508
     },
     "Cube_Data/globalgamemanagers.assets": {
-      "sha256": "963e4c9fc305d39efb5eaa2f868ec3ddb2ea43ba81fc6ba9576565bbf0a2687d",
-      "size": 1501120
+      "sha256": "de85ee3bed9405e156d931eb386dca7a57991801595b2453e3e8481cba6b6fc9",
+      "size": 1501232
     },
     "Cube_Data/globalgamemanagers.assets.resS": {
       "sha256": "26b24bbd0bdb7017ecbac3b829c0ed7c4848bc343af5702e96ebdb75a7258b04",
       "size": 6174944
     },
     "Cube_Data/level0": {
-      "sha256": "7a585c2e9d024a65740f8ea080c3e3211562b6a9ce743db9bafb3f53e026291c",
+      "sha256": "e33ceac3c97664c15b2c304331b1c4a88bd65fe3d130f88f25ffd3905fbee0a4",
       "size": 2948
     },
     "Cube_Data/Managed/Assembly-CSharp.dll": {
-      "sha256": "5a82e028f9f0cfa3cd7864880492d8a05f571a1ae112ecb39c8980d53b9a2deb",
-      "size": 603136
+      "sha256": "74d4aa6008598437abbb25b53e35f78c27be7441664fd6b137577c761305d666",
+      "size": 615424
     },
     "Cube_Data/Managed/Mono.Security.dll": {
       "sha256": "92c374092ab38e2e5fe9750376d1499addc4d5369e2aad650f52d4cf7c80c3c6",
@@ -782,8 +782,8 @@
       "size": 16938920
     },
     "Cube_Data/resources.assets": {
-      "sha256": "9ce0c53dbd8adc36d2c18c6d81a2515187499ddf66c8846d6e9e05338692b8f7",
-      "size": 31697152
+      "sha256": "63766c1435cbef0f5e4c48619fabb715bbdb244d9e2d3d6536d4c840d802ce42",
+      "size": 31701004
     },
     "Cube_Data/resources.assets.resS": {
       "sha256": "1d8ba02dbe8b19ce4dc340a7554699db1da74b969f391c2f38f48293bb9cdece",
@@ -791,8 +791,8 @@
       "url": "https://github.com/FyllyMan/cube-builds/releases/download/v0.2.1/Cube_Data__resources.assets.resS"
     },
     "Cube_Data/resources.resource": {
-      "sha256": "4ebcd0e58b9a1aa1e055203604e9fe055b1e6f9e433046bc371e1720cb77af0c",
-      "size": 289408
+      "sha256": "90ab1ca362bcac56fdbdbb34a49142c4fbf78684bd4f2d4ba20b03e699d43c52",
+      "size": 2352256
     },
     "Cube_Data/Resources/unity default resources": {
       "sha256": "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61",
@@ -811,7 +811,7 @@
       "size": 5915
     },
     "Cube_Data/sharedassets0.assets": {
-      "sha256": "d5855fce11a596f170b8b439398a636d5c67c0d9b4df9dab838ea59f4ed1fd1d",
+      "sha256": "5a8e288c61be62274d7707cba37337f59e4b9554329ef33871b1bed744e1368a",
       "size": 17308
     },
     "Cube_Data/sharedassets0.assets.resS": {
